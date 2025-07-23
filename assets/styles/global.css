@@ -1,0 +1,273 @@
+body {
+    font-family: "Vazirmatn";
+}
+.logo {
+    color: black;
+    font-weight: bold;
+    font-size: 32px;
+    margin: 37px 40px 37px 100px;
+}
+.header {
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+}
+.menu , .menu-search , .logo {
+        width: 1240px;
+        height: 20px;
+}
+.submit-1 {
+    padding: 0px;
+    margin: 0px 14px 0px 40px;
+}
+.submit-1 {
+    padding: 0px;
+}
+.menu {
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+}
+.menu-list {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin: 9px 40px;
+}
+.menu-search {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.menu-search img {
+    width: 24px;
+    height: 24px;
+}
+.menu-search button {
+    width: 24px;
+    height: 24px;
+    background-color:transparent;
+    border:none;
+    cursor: pointer;
+}
+.item-1, .item-2, .item-3, .item-4 {
+    font-weight: 400;
+    cursor: pointer;
+    height: 22px;
+    font-size: 16px;
+    margin: 0px 24px 0px 0px;
+    gap: 4px;
+    justify-content: center;
+    text-align: center;
+}
+.item-1 {
+    width: 37px;
+}
+.item-2{
+    width: 56px;
+}
+.item-3 {
+    width: 87px;
+}
+.item-4{
+    width: 49px;
+}
+.background1 {
+    background-image:url('/assets/images/fofo.jpg');
+    background-size: 490px;
+    background-repeat: no-repeat;
+    background-color: #f2f0f1;
+    background-position:right;
+    width: 100%;
+    height: 613px;
+    position: relative;
+}
+.overlay-image {
+    position: absolute;
+    height: 56px;
+    width: 56px;
+    top: 20%;
+    left: 60%;
+    margin: 10px;
+}
+.overlay-image0 {
+    position: absolute;
+    height: 104px;
+    width: 104px;
+    top: 35%;
+    left: 50%;
+    margin: 40px;
+}
+.line {
+    width: 1px;
+    height: 75px;
+}
+.state {
+    display: flex;
+    align-items: center;
+    margin: 0 50px;
+    position: relative;
+    top: -20px;
+}
+.state-item {
+    padding: 0px 50px;
+    margin: 0;
+}
+.big-text h1 {
+    margin: 30px;
+    line-height: 1.2;
+
+}
+.text-1 {
+    font-weight: bold;
+    font-size: 45px;
+    text-shadow: 0 0 10px white;
+    padding: 40px;
+    margin: 0;
+}
+.text-2 {
+    font-size: 27px;
+    font-weight: 400;
+    margin: 20px;
+    padding: 20px;
+}
+.button-shop {
+    border-radius: 80px;
+    font-weight: 500;
+    font-size: 15px;
+    margin: 40px;
+    color: #ffff;
+    background-color: black;
+    padding: 15px 60px 15px 60px;
+    cursor: pointer;
+}
+.rectangle {
+    background-color: black;
+    height: 120px;
+}
+.brand {
+    padding: 40px 65px;
+    /* height: 50px;
+    min-width: 375px; */
+}
+.search {
+   border-radius: 50px;
+   border: none;
+   background-color: #F0F0F0;
+   padding: 10px 20px;
+   width: 500px;
+
+}
+.search input::placeholder {
+    text-align: left;
+}
+.number {
+    margin: 0px;
+    font-size: 50px;
+}
+.info {
+    margin: 0px;
+    font-size: 20px;
+    font-weight: 100;
+}
+.textpart1 {
+    text-align: center;
+    font-weight: 700;
+    font-size: 48px;
+    margin-top: 72px;
+    margin-bottom: 55px;
+}
+.box-1 {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.box-2 {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+
+}
+.dress {
+    cursor: pointer;
+
+}
+.dress-card {
+    display: flex;
+    flex-direction: column;
+    align-items: last baseline;
+    text-align: center;
+}
+.flex-button {
+    display: flex;
+    justify-content: center;
+}
+hr {
+    border: 1px;
+    background-color:  rgba(0, 0, 0, 0.10);
+    width:1240.0000000000048px;
+    height: 2px;
+}
+.ex-dress {
+    font-size: 20px;
+    font-weight: 700;
+}
+.star {
+    display: flex;
+    height: 18.48987579345703px;
+    width: 104px;
+    gap: 5.31px;
+}
+.price {
+    display: flex;
+    font-size: 24px;
+    font-weight: 700;
+    gap: 10px;
+}
+.button-view , .button-view2 {
+    border-color: rgba(0, 0, 0, 0.10);
+    border-radius: 80px;
+    height:52px ;
+    width:218px ;
+    font-size: 16px;
+    background-color: transparent;
+    cursor: pointer;
+}
+.button-view {
+    margin-top: 36px;
+    margin-bottom: 64px;
+}
+.button-view2 {
+    margin-top: 36px;
+    margin-bottom: 80px;
+}
+.textpart2 {
+    margin-top: 64px;
+    margin-bottom: 55px;
+    font-size: 48px;
+    font-weight: 700;
+    text-align: center;
+}
+.flex-img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.nmdonm {
+     margin: 0px 101px 80px 100px;
+}
+.text-3 {
+    width: 654px;
+    height: 58px;
+    font-size: 48px;
+    font-weight: 700;
+    margin: 0px 0px 40px 100px;
+}
+.flex-text {
+    display: flex;
+    align-items:last baseline;
+}
+.direction {
+    justify-self: right;
+}
