@@ -20,9 +20,6 @@ body {
     padding: 0px;
     margin: 0px 14px 0px 40px;
 }
-.submit-1 {
-    padding: 0px;
-}
 .menu {
     flex-grow: 1;
     display: flex;
@@ -270,4 +267,56 @@ hr {
 }
 .direction {
     justify-self: right;
+}
+.container {
+    background-color: #F0F0F0;
+    justify-content: center;
+    align-content: center;
+    width: 1239px;
+    height: 866px;
+    display: grid;
+    grid-template-columns: repeat(2 , 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    margin: 0 auto;
+    border-radius: 16px;
+    position: relative;
+}
+.container img {
+    position: absolute;
+}
+.casual {
+    width: 407px;
+    height: 289px;
+    border-radius: 20px;
+    top: 192px;
+    left: 64px;
+}
+.formal {
+    width: 684px;
+    height: 289px;
+    border-radius: 20px;
+    top: 192px;
+    left: 491px;
+}
+.party {
+    width: ;
+    height: ;
+    border-radius: 20px;
+    top: 501px;
+    left: 64px;
+}
+.gym {
+    width: 407px;
+    height: 289px;
+    border-radius: 20px;
+    top: 501px;
+    left: 768px;
+}
+.container-titel {
+    font-size: 48px;
+    font-weight: 700;
+    margin: 0;
+    position: absolute;
+    top: 70px;
+    left: 276px;
 }
