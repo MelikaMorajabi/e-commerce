@@ -1,11 +1,9 @@
-body {
-    font-family: "Vazirmatn";
-}
 .logo {
     color: black;
     font-weight: bold;
     font-size: 32px;
     margin: 37px 40px 37px 100px;
+    font-family: 'Integralcf';
 }
 .header {
     display: flex;
@@ -13,7 +11,7 @@ body {
     align-items: center;
 }
 .menu , .menu-search , .logo {
-        width: 1240px;
+        max-width: 100%;
         height: 20px;
 }
 .submit-1 {
@@ -30,6 +28,7 @@ body {
     justify-content: center;
     list-style: none;
     margin: 9px 40px;
+    font-family: 'Satoshi';
 }
 .menu-search {
     display: flex;
@@ -75,23 +74,23 @@ body {
     background-repeat: no-repeat;
     background-color: #f2f0f1;
     background-position:right;
-    width: 100%;
-    height: 613px;
+    /* width: 100%;
+    height: 613px; */
     position: relative;
 }
 .overlay-image {
     position: absolute;
     height: 56px;
     width: 56px;
-    top: 20%;
-    left: 60%;
+    top: 10%;
+    left: 72%;
     margin: 10px;
 }
 .overlay-image0 {
     position: absolute;
     height: 104px;
     width: 104px;
-    top: 35%;
+    top: 15%;
     left: 50%;
     margin: 40px;
 }
@@ -105,38 +104,43 @@ body {
     margin: 0 50px;
     position: relative;
     top: -20px;
+
 }
 .state-item {
     padding: 0px 50px;
     margin: 0;
+    font-family: 'Satoshi', sans-serif;
+    font-feature-settings: "lnum";
 }
 .big-text h1 {
     margin: 30px;
     line-height: 1.2;
-
 }
 .text-1 {
-    font-weight: bold;
-    font-size: 45px;
+    font-weight: 700;
+    font-size: 64px;
     text-shadow: 0 0 10px white;
-    padding: 40px;
+    padding: 103px 0 0 100px;
     margin: 0;
+    font-family: 'Integralcf';
 }
 .text-2 {
-    font-size: 27px;
+    font-size: 16px;
     font-weight: 400;
-    margin: 20px;
-    padding: 20px;
+    margin: 30px 0 32px 100px;
+    padding: 0;
+    font-family: 'Satoshi';
 }
 .button-shop {
     border-radius: 80px;
     font-weight: 500;
     font-size: 15px;
-    margin: 40px;
+    margin: 0 0 48px 100px;
     color: #ffff;
     background-color: black;
     padding: 15px 60px 15px 60px;
     cursor: pointer;
+    font-family: 'Satoshi';
 }
 .rectangle {
     background-color: black;
@@ -160,12 +164,15 @@ body {
 }
 .number {
     margin: 0px;
-    font-size: 50px;
+    font-size: 40px;
+    font-family: 'Satoshi-Variable';
+
 }
 .info {
     margin: 0px;
-    font-size: 20px;
-    font-weight: 100;
+    font-size: 16px;
+    font-weight: 400;
+    font-family: 'Satoshi';
 }
 .textpart1 {
     text-align: center;
@@ -173,6 +180,7 @@ body {
     font-size: 48px;
     margin-top: 72px;
     margin-bottom: 55px;
+    font-family: 'Integralcf';
 }
 .box-1 {
     display: flex;
@@ -209,6 +217,7 @@ hr {
 .ex-dress {
     font-size: 20px;
     font-weight: 700;
+  font-family: 'Satoshi-Variable';
 }
 .star {
     display: flex;
@@ -221,6 +230,7 @@ hr {
     font-size: 24px;
     font-weight: 700;
     gap: 10px;
+    font-family: 'Satoshi-Variable';
 }
 .button-view , .button-view2 {
     border-color: rgba(0, 0, 0, 0.10);
@@ -234,6 +244,9 @@ hr {
 .button-view {
     margin-top: 36px;
     margin-bottom: 64px;
+    font-family: 'Satoshi-Variable';
+    font-weight: 500;
+    font-size: 16px;
 }
 .button-view2 {
     margin-top: 36px;
@@ -245,6 +258,7 @@ hr {
     font-size: 48px;
     font-weight: 700;
     text-align: center;
+    font-family: 'Integralcf';
 }
 .flex-img {
     display: flex;
@@ -260,6 +274,7 @@ hr {
     font-size: 48px;
     font-weight: 700;
     margin: 0px 0px 40px 100px;
+    font-family: 'Integralcf';
 }
 .flex-text {
     display: flex;
@@ -272,13 +287,14 @@ hr {
     background-color: #F0F0F0;
     justify-content: center;
     align-content: center;
+    max-width: 100%;
     width: 1239px;
     height: 866px;
     display: grid;
     grid-template-columns: repeat(2 , 1fr);
     grid-template-rows: repeat(2, 1fr);
     margin: 0 auto;
-    border-radius: 16px;
+    border-radius: 40px;
     position: relative;
 }
 .container img {
@@ -290,6 +306,7 @@ hr {
     border-radius: 20px;
     top: 192px;
     left: 64px;
+    cursor: pointer;
 }
 .formal {
     width: 684px;
@@ -297,13 +314,15 @@ hr {
     border-radius: 20px;
     top: 192px;
     left: 491px;
+    cursor: pointer;
 }
 .party {
-    width: ;
-    height: ;
+    width: 684px;
+    height: 289px;
     border-radius: 20px;
     top: 501px;
     left: 64px;
+    cursor: pointer;
 }
 .gym {
     width: 407px;
@@ -311,6 +330,8 @@ hr {
     border-radius: 20px;
     top: 501px;
     left: 768px;
+    border: 0;
+    cursor: pointer;
 }
 .container-titel {
     font-size: 48px;
@@ -318,5 +339,16 @@ hr {
     margin: 0;
     position: absolute;
     top: 70px;
-    left: 276px;
+    left: 315px;
+    font-family: 'Integralcf';
+}
+.container button {
+    border: 0;
+    border-radius: 40px;
+}
+.Arrow {
+    border: 0;
+    border-bottom: 0;
+    background-color: #ffff;
+    font-family: 'Integralcf';
 }
