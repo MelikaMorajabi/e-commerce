@@ -244,7 +244,7 @@ hr {
 .button-view {
     margin-top: 36px;
     margin-bottom: 64px;
-    font-family: 'Satoshi-Variable';
+    font-family: 'Integralcf';
     font-weight: 500;
     font-size: 16px;
 }
@@ -352,6 +352,7 @@ hr {
     border-bottom: 0;
     background-color: #ffff;
     font-family: 'Integralcf';
+    cursor: pointer;
 }
 .coment img {
     margin-left: 20px;
@@ -359,3 +360,58 @@ hr {
 .coment5 {
     margin: 0;
 }
+.container2 {
+    background-color: black;
+    border-radius: 20px;
+    justify-self: center;
+    align-self: center;
+    /* display: grid; */
+    width: 1240px;
+    height: 180px;
+    margin-top: 80.42px;
+    position: relative;
+}
+.email-input {
+   border-radius: 62px;
+   border: none;
+   background-color: #F0F0F0;
+   padding: 10px 20px;
+   width: 349px;
+   height: 20px;
+   position: absolute;
+   top: 36px;
+   right:64px ;
+}
+.email-button {
+   border-radius: 62px;
+   border: none;
+   background-color: #F0F0F0;
+   width: 389px;
+   height: 46px;
+   position: absolute;
+   top: 98px;
+   right:64px ;
+   /* font-family: 'Satoshi-Variable'; */
+   font-weight: 500;
+   font-size: 16px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+.container-titel2 {
+    border: none;
+    background-color: 0;
+    color: #F0F0F0;
+    font-family: 'Integralcf';
+    font-weight: 700;
+    font-size: 40px;
+    position: absolute;
+    bottom: 9px;
+    left: 64px;
+}
+/* .fotter {
+    background-color: #F0F0F0;
+    display: grid;
+    grid-template-columns: repeat(5 , 1fr);
+    grid-template-rows: repeat(5 , 1fr);
+} */
