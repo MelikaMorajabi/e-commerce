@@ -551,3 +551,6 @@ hr {
     width: 28px;
     height: 28px;
 }
+.footer a {
+    position: absolute;
+}
