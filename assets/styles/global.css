@@ -1,3 +1,18 @@
+@font-face {
+  font-family: 'Satoshi-Variable';
+  src: url('../fonts/Satoshi-Variable.woff2') format('woff2'),
+       url('../fonts/Satoshi-Variable.woff') format('woff');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Satoshi';
+  src: url('../fonts/Satoshi-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+}
+
 .logo {
     color: black;
     font-weight: bold;
@@ -369,7 +384,8 @@ hr {
     width: 1240px;
     height: 180px;
     margin-top: 80.42px;
-    position: relative;
+    /* top: -170px; */
+    position: absolute;
 }
 .email-input {
    border-radius: 62px;
@@ -391,7 +407,7 @@ hr {
    position: absolute;
    top: 98px;
    right:64px ;
-   /* font-family: 'Satoshi-Variable'; */
+   font-family: 'Satoshi-Variable';
    font-weight: 500;
    font-size: 16px;
    display: flex;
@@ -409,9 +425,101 @@ hr {
     bottom: 9px;
     left: 64px;
 }
-/* .fotter {
+.footer {
     background-color: #F0F0F0;
-    display: grid;
-    grid-template-columns: repeat(5 , 1fr);
-    grid-template-rows: repeat(5 , 1fr);
-} */
+    margin-top: 170px;
+    width: 100%;
+    height: 499px;
+    position: relative;
+}
+.logo2 {
+    position: absolute;
+    top: 140px;
+    left: 101px;
+    font-weight: 700;
+    font-size: 33.45px;
+    font-family: 'Integralcf';
+
+}
+.text {
+    font-size: 14px;
+    font-weight: 400;
+    font-family: 'Satoshi-Variable';
+    position: absolute;
+    top: 230px;
+    left: 101px;
+}
+.text-Company {
+    position: absolute;
+    top: 172px;
+    left: 462.5px;
+    font-family: 'Satoshi-Variable';
+    font-weight: 600;
+    font-size: 16px;
+    width: 98px;
+    height: 18px;
+}
+.About {
+    position: absolute;
+    left: 466px;
+    top: 230px;
+    font-size: 16px;
+    font-weight: 400;
+    font-family: 'Satoshi-Variable';
+}
+
+.text-help {
+    position: absolute;
+    top: 172px;
+    left: 600px;
+    font-family: 'Satoshi-Variable';
+    font-weight: 600;
+    font-size: 16px;
+    width: 98px;
+    height: 18px;
+}
+
+.help {
+    position: absolute;
+    left: 600px;
+    top: 230px;
+    font-size: 16px;
+    font-weight: 400;
+    font-family: 'Satoshi-Variable';
+}
+.text-FAQ {
+    position: absolute;
+    top: 172px;
+    left: 830px;
+    font-family: 'Satoshi-Variable';
+    font-weight: 600;
+    font-size: 16px;
+    width: 98px;
+    height: 18px;
+}
+.FAQ {
+    position: absolute;
+    left: 830px;
+    top: 230px;
+    font-size: 16px;
+    font-weight: 400;
+    font-family: 'Satoshi-Variable';
+}
+.text-Resources {
+    position: absolute;
+    top: 172px;
+    left: 1093px;
+    font-family: 'Satoshi-Variable';
+    font-weight: 600;
+    font-size: 16px;
+    width: 98px;
+    height: 18px;
+}
+.Resources {
+    position: absolute;
+    left: 1093px;
+    top: 230px;
+    font-size: 16px;
+    font-weight: 400;
+    font-family: 'Satoshi-Variable';
+}
