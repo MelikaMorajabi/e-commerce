@@ -523,3 +523,31 @@ hr {
     font-weight: 400;
     font-family: 'Satoshi-Variable';
 }
+.icon1 {
+    position: absolute;
+    left: 101px;
+    top: 330px;
+    width: 28px;
+    height: 28px;
+}
+.icon2 {
+    position: absolute;
+    left: 151px;
+    top: 330px;
+    width: 28px;
+    height: 28px;
+}
+.icon3 {
+    position: absolute;
+    left: 201px;
+    top: 330px;
+    width: 28px;
+    height: 28px;
+}
+.icon4 {
+    position: absolute;
+    left: 251px;
+    top: 330px;
+    width: 28px;
+    height: 28px;
+}
